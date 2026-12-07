@@ -8,13 +8,25 @@
         "skills": "Skills"
     },
     "home": {
+        "greeting": "Hello world, I'm",
+        "pretext": "Focus:",
         "title": "Joan Gutiérrez",
-        "pretext": "I'am ",
-        "subtitles": "FullStack Developer,Data Engineer"
+        "architecture": "Software Architecture",
+        "distributed_systems": "Distributed Systems",
+        "data_engineering": "Data Engineering",
+        "pause_specialties": "Pause rotation",
+        "resume_specialties": "Resume rotation",
+        "enable_specialties": "Enable animation",
+        "description": "I build enterprise applications and integrate systems. My work includes messaging services, reporting, and ERP, with a focus on data engineering.",
+        "view_projects": "View projects"
     },
     "about_me": {
-        "title": "Hi, I'm Joan!",
-        "download_cv": "Download CV"
+        "title": "Engineering with purpose.",
+        "download_cv": "Download CV",
+        "photo_alt": "Portrait of Joan Gutiérrez",
+        "experience_years": "Years of experience",
+        "cloud": "Cloud",
+        "enterprise_systems": "Enterprise systems"
     },
     "skills": {
         "title": "Skills",

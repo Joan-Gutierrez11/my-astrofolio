@@ -8,13 +8,25 @@
         "skills": "Habilidades"
     },
     "home": {
+        "greeting": "Hola, soy",
+        "pretext": "Enfoque:",
         "title": "Joan Gutiérrez",
-        "pretext": "Soy ",
-        "subtitles": "Desarrollador FullStack,Ingeniero de Datos"
+        "architecture": "Arquitectura de software",
+        "distributed_systems": "Sistemas distribuidos",
+        "data_engineering": "Ingeniería de datos",
+        "pause_specialties": "Pausar rotación",
+        "resume_specialties": "Reanudar rotación",
+        "enable_specialties": "Activar animación",
+        "description": "Desarrollo aplicaciones empresariales e integro sistemas. Mi trabajo incluye servicios de mensajería, reportes y ERP, con un enfoque en ingeniería de datos.",
+        "view_projects": "Ver proyectos"
     },
     "about_me": {
-        "title": "Hola, soy Joan!",
-        "download_cv": "Descargar CV"
+        "title": "Ingeniería con propósito.",
+        "download_cv": "Descargar CV",
+        "photo_alt": "Retrato de Joan Gutiérrez",
+        "experience_years": "Años de experiencia",
+        "cloud": "Nube",
+        "enterprise_systems": "Sistemas empresariales"
     },
     "skills": {
         "title": "Habilidades",

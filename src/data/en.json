@@ -5,7 +5,10 @@
     },
     "about": {
         "title": "About Me",
-        "description": "Full Stack Developer focused on backend development and building scalable software solutions. Experience developing enterprise applications, REST APIs, and microservices using Laravel, Vue.js, Django, and Google Cloud Platform. Passionate about software architecture, system efficiency, and creating robust, maintainable products with high impact."
+        "description": "I’m Joan Gutiérrez. I’ve built enterprise applications and APIs, and worked with messaging services, reporting, ERP, and legacy systems.",
+        "focus": "My professional focus spans software architecture, distributed systems, and data engineering.",
+        "role": "Semi-Senior Systems Analyst",
+        "markets": "Ecuador and international remote work"
     },
     "experience": [
         {

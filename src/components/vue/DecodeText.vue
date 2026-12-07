@@ -7,7 +7,7 @@ const { text, revealSpeed = 5, frameDelay = 50 } = defineProps<{
     frameDelay?: number
 }>();
 
-const displayText = ref('')
+const displayText = ref(text);
 const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
 
 let interval: ReturnType<typeof setInterval> | null = null;
@@ -22,6 +22,10 @@ function randomWord(length: number): string {
 }
 
 onMounted(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
     const words = text.split(' ');
     displayText.value = words.map(w => randomWord(w.length)).join(' ');
 

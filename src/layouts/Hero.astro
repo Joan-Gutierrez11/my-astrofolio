@@ -1,22 +1,61 @@
 ---
+import HeroDiagram from "@components/HeroDiagram.astro";
 import Typed from "@components/vue/Typed.vue";
 import { useTranslations } from "@utils/i18n";
 
 const t = useTranslations(Astro.currentLocale ?? "es");
+
+const specialties: [string, ...string[]] = [
+    t("messages.home.architecture"),
+    t("messages.home.distributed_systems"),
+    t("messages.home.data_engineering"),
+];
+
+const cvDownloadUrl = import.meta.env.CV_DOWNLOAD_URL?.trim();
 ---
 
-<div class="hero min-h-screen bg-image">
-    <div class="hero-overlay"></div>
-    <div class="hero-content text-neutral-content text-center">
-        <div class="space-y-4 px-4">
-            <h1 class="text-5xl font-bold">{t("messages.home.title")}</h1>
-            <div class="bg-gray-900/60 backdrop-blur-md rounded-lg border border-gray-700/50 shadow-lg max-w-lg mx-auto px-5 py-4 mt-10">
-                <Typed 
+<div class="grid min-h-[calc(100svh-4rem)] w-full items-center bg-[#10141C] bg-[radial-gradient(ellipse_at_top,#00D19A0D,transparent_65%)] text-[#EDF6FA]">
+    <div class="mx-auto w-full max-w-5xl px-5 py-8 text-center sm:px-10 lg:py-10">
+        <div class="mx-auto w-full max-w-4xl sm:w-[min(100%,92svh)] mb-20">
+            <HeroDiagram />
+        </div>
+        <h1 class="text-[clamp(2rem,6vw,4.25rem)] leading-tight font-bold tracking-tight text-balance">
+            {t("messages.home.title")}
+        </h1>
+        <p class="mt-2 text-lg font-medium text-[#EDF6FA] sm:text-2xl">
+            Software Engineer
+        </p>
+        <div class="mx-auto mt-5 max-w-2xl overflow-hidden rounded-xl border border-[#303944] bg-[#181D23] text-left shadow-lg shadow-black/20">
+            <div class="flex items-center gap-1.5 border-b border-[#303944] bg-[#1D242C] px-4 py-2.5" aria-hidden="true">
+                <span class="size-2 rounded-full bg-[#00D19A]"></span>
+                <span class="size-2 rounded-full bg-[#9CA6B5]/55"></span>
+                <span class="size-2 rounded-full bg-[#9CA6B5]/30"></span>
+            </div>
+            <div class="flex min-h-20 items-center justify-center px-4 py-3 sm:min-h-14 sm:px-5">
+                <Typed
                     client:visible
-                    texts={t("messages.home.subtitles").split(",")}
-                    pretext={t("messages.home.pretext")}
+                    texts={specialties}
+                    pretext={""}
                 />
             </div>
+        </div>
+
+        <p class="mx-auto mt-5 max-w-[60ch] text-sm leading-relaxed text-pretty text-[#9CA6B5] sm:text-base">
+            {t("messages.home.description")}
+        </p>
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <a class="inline-flex min-h-11 items-center gap-2 rounded-md bg-[#00D19A] px-4 py-2.5 text-sm font-semibold text-[#10141C] hover:bg-[#EDF6FA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00D19A]" href="#projects">
+                {t("messages.home.view_projects")}
+                <span aria-hidden="true">↓</span>
+            </a>
+            {cvDownloadUrl && (
+                <a class="inline-flex min-h-11 items-center rounded-md border border-[#00D19A] px-4 py-2.5 text-sm font-semibold text-[#00D19A] hover:bg-[#1D242C] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00D19A]" href={cvDownloadUrl} target="_blank" rel="noopener noreferrer">
+                    {t("messages.about_me.download_cv")}
+                </a>
+            )}
+            <a class="inline-flex min-h-11 items-center rounded-md px-3 py-2.5 text-sm font-semibold text-[#9CA6B5] hover:text-[#EDF6FA] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00D19A]" href="#contact">
+                {t("messages.sections.contact")}
+            </a>
         </div>
     </div>
 </div>
